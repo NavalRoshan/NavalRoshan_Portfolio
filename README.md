@@ -11,39 +11,39 @@ I bring a versatile approach to data storytelling, combining a business and HR b
 - **MBA (Human Resource Management)** - *University of Madras (Distance Education), pursuing*
 - **BBA** - *SRM University, Chennai (2023-2026)*
 
- ## 💼 Experience
- ### 🔹 Data Analyst Intern — Rows & Columns, Kerala (June 2026 – Present)
- - Working on real-world datasets using **Excel**, **SQL**, **Power BI**, **Tableau** and **Python**
- - Cleaning, transforming and validating raw data before analysis
- - Writing **SQL** queries (joins, GROUP BY, subqueries) to extract and summarise data from SQL Server
- - Building interactive dashboards and KPI reports in **Power BI** and **Excel**
- - Completed hands-on projects in HR and logistics analytics and presented findings
- - Collected and structured data through APIs using **Python**
+## 💼 Experience
+### 🔹 Data Analyst Intern — Rows & Columns, Kerala (June 2026 – Present)
+- Working on real-world datasets using **Excel**, **SQL**, **Power BI**, **Tableau** and **Python**
+- Cleaning, transforming and validating raw data before analysis
+- Writing **SQL** queries (joins, GROUP BY, subqueries) to extract and summarise data from SQL Server
+- Building interactive dashboards and KPI reports in **Power BI** and **Excel**
+- Completed hands-on projects in HR and logistics analytics and presented findings
+- Collected and structured data through APIs using **Python**
 
- ## 📊 Projects
- ### HR Analytics Dashboard – [Excel]
- - 🎯 Helped HR get one clear view of workforce size, attendance, salary and performance across 500 employees.
- - 🔍 Built an interactive Excel dashboard with KPI cards, department-wise charts, slicers and a refresh button.
- - 📈 Showed 455 active and 45 resigned employees (9% attrition), 87.7% average attendance and 109 employees eligible for promotion.
- ![View_Dashboard](Dashboard.png)
+## 📊 Projects
+### HR Analytics Dashboard – [Excel]
+- 🎯 Helped HR get one clear view of workforce size, attendance, salary and performance across 500 employees.
+- 🔍 Built an interactive Excel dashboard with KPI cards, department-wise charts, slicers and a refresh button.
+- 📈 Showed 455 active and 45 resigned employees (9% attrition), 87.7% average attendance and 109 employees eligible for promotion.
+![View_Dashboard](Dashboard.png)
 
- ## 🧠 Tools & Skills
- ![Power BI](https://img.shields.io/badge/-Power%20BI-239120?logo=Power-BI&logoColor=white)
- ![MS Excel](https://img.shields.io/badge/-Excel-217346?logo=Microsoft-Excel&logoColor=white) 
- ![SQL](https://img.shields.io/badge/-SQL-CC2927?logo=MySQL&logoColor=white)
- ![Tableau](https://img.shields.io/badge/-Tableau-E97627?logo=Tableau&logoColor=white)
- ![Python](https://img.shields.io/badge/-Python-3776AB?logo=Python&logoColor=white)
+## 🧠 Tools & Skills
+![Power BI](https://img.shields.io/badge/-Power%20BI-239120?logo=Power-BI&logoColor=white)
+![MS Excel](https://img.shields.io/badge/-Excel-217346?logo=Microsoft-Excel&logoColor=white) 
+![SQL](https://img.shields.io/badge/-SQL-CC2927?logo=MySQL&logoColor=white)
+![Tableau](https://img.shields.io/badge/-Tableau-E97627?logo=Tableau&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=Python&logoColor=white)
 
- ## 📜 Certifications
- - ✅ Data Analytics Course – Rows & Columns
+## 📜 Certifications
+- ✅ Data Analytics Course – Rows & Columns
 
- ## 🎯 Interests
- - 📊 Dashboard Design
- - 🎬 Movies & 🎒 Traveling
- - 🤖 Learning new tools (Spark, PySpark, Databricks, cloud)
+## 🎯 Interests
+- 📊 Dashboard Design
+- 🎬 Movies & 🎒 Traveling
+- 🤖 Learning new tools (Spark, PySpark, Databricks, cloud)
   
- ## 📫 Contact Details
- *Let’s connect and see how we can make a difference together!*
+## 📫 Contact Details
+*Let’s connect and see how we can make a difference together!*
 <table>
   <tbody>
     <tr>
