@@ -37,12 +37,11 @@ I bring a versatile approach to data storytelling, combining a business and HR b
   
  ## 📫 Contact Details
  *Let’s connect and see how we can make a difference together!*
- <table>
+<table>
   <tbody>
     <tr>
       <td>📧</td>
       <td><a href="mailto:navalroshan39@gmail.com">navalroshan39@gmail.com</a></td>
-
     </tr>
     <tr>
       <td>📞</td>
@@ -58,9 +57,7 @@ I bring a versatile approach to data storytelling, combining a business and HR b
     </tr>
     <tr>
       <td>🌐</td>
-      <td><a href="https://www.linkedin.com/in/muhammednavalroshanp2005">Let’s connect on LinkedIn</a></td>
+      <td><a href="https://www.linkedin.com/in/muhammednavalroshanp2005/">Let’s connect on LinkedIn</a></td>
     </tr>
   </tbody>
 </table>
-
- 
